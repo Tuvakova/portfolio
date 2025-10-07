@@ -1,0 +1,274 @@
+body {
+	font-family: 'Montserrat', serif;
+	font-weight: 400;
+	margin: 0;
+	padding: 0;
+	background-color: #f4f4f4;
+}
+
+#hero {
+	background: linear-gradient(to bottom, #000 0%, #000 90%, #87CEEB 100%);
+	color: white;
+	text-align: center;
+	padding: 100px 20px;
+	position: relative;
+}
+
+#hero::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-image: radial-gradient(circle at 20% 80%, white 1px, transparent 1px),
+		radial-gradient(circle at 40% 40%, white 1px, transparent 1px),
+		radial-gradient(circle at 60% 20%, white 1px, transparent 1px),
+		radial-gradient(circle at 80% 60%, white 1px, transparent 1px),
+		radial-gradient(circle at 10% 30%, white 1px, transparent 1px),
+		radial-gradient(circle at 50% 70%, white 1px, transparent 1px),
+		radial-gradient(circle at 70% 10%, white 1px, transparent 1px),
+		radial-gradient(circle at 90% 90%, white 1px, transparent 1px);
+	background-size: 200px 200px;
+	animation: twinkle 2s infinite alternate;
+	pointer-events: none;
+}
+
+@keyframes twinkle {
+	0% { opacity: 1; }
+	100% { opacity: 0.5; }
+}
+
+#hero h1 {
+	font-size: 2.5em;
+}
+
+#hero p {
+	font-size: 1.2em;
+}
+
+#hero button {
+	background-color: #fff; /* Белая кнопка для контраста */
+	color: #000;
+	border: none;
+	padding: 10px 20px;
+	cursor: pointer;
+	margin-top: 20px;
+}
+
+.galaxy {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+
+.planet {
+	position: absolute;
+	border-radius: 50%;
+	transition: transform 0.3s ease;
+	pointer-events: auto;
+	cursor: pointer;
+}
+
+#earth {
+	width: 50px;
+	height: 50px;
+	background: linear-gradient(to bottom, #4CAF50, #2E7D32);
+	top: 30%;
+	left: 20%;
+}
+
+#earth::before {
+	content: '';
+	position: absolute;
+	top: -10px; /* Сдвиг вверх для центрирования */
+	left: -10px; /* Сдвиг влево для центрирования */
+	width: 75px; /* Ширина кольца (больше планеты) */
+	height: 75px; /* Высота кольца */
+	border: 2px solid rgba(255, 255, 255, 0.5); /* Полупрозрачные кольца */
+	border-radius: 50%; /* Круг */
+	background: radial-gradient(circle, transparent 40%, rgba(179, 229, 252, 0.3) 50%, transparent 60%); /* Градиент для реализма */
+	z-index: -1; /* За планетой */
+}
+
+#mars {
+	width: 40px;
+	height: 40px;
+	background: linear-gradient(to bottom, #FF5722, #D84315);
+	top: 50%;
+	left: 60%;
+}
+
+#mars::before {
+	content: '';
+	position: absolute;
+	top: -10px; /* Сдвиг вверх для центрирования */
+	left: -10px; /* Сдвиг влево для центрирования */
+	width: 75px; /* Ширина кольца (больше планеты) */
+	height: 75px; /* Высота кольца */
+	border: 2px solid rgba(255, 255, 255, 0.5); /* Полупрозрачные кольца */
+	border-radius: 50%; /* Круг */
+	background: radial-gradient(circle, transparent 40%, rgba(179, 229, 252, 0.3) 50%, transparent 60%); /* Градиент для реализма */
+	z-index: -1; /* За планетой */
+}
+
+#venus {
+	width: 45px;
+	height: 45px;
+	background: linear-gradient(to bottom, #FFC107, #FF9800);
+	top: 70%;
+	left: 40%;
+}
+
+#venus::before {
+	content: '';
+	position: absolute;
+	top: -10px; /* Сдвиг вверх для центрирования */
+	left: -10px; /* Сдвиг влево для центрирования */
+	width: 75px; /* Ширина кольца (больше планеты) */
+	height: 75px; /* Высота кольца */
+	border: 2px solid rgba(255, 255, 255, 0.5); /* Полупрозрачные кольца */
+	border-radius: 50%; /* Круг */
+	background: radial-gradient(circle, transparent 40%, rgba(179, 229, 252, 0.3) 50%, transparent 60%); /* Градиент для реализма */
+	z-index: -1; /* За планетой */
+}
+
+#uran {
+	width: 55px;
+	height: 55px;
+	background: linear-gradient(to bottom, #4FC3F7, #0288D1);
+	border: 2px solid #B3E5FC;
+	top: 40%;
+	left: 80%;
+}
+
+#uran::before {
+	content: '';
+	position: absolute;
+	top: -10px;
+	left: -10px;
+	width: 75px;
+	height: 75px;
+	border: 2px solid rgba(255, 255, 255, 0.5);
+	border-radius: 50%;
+	background: radial-gradient(circle, transparent 40%, rgba(179, 229, 252, 0.3) 50%, transparent 60%); /* Градиент для реализма */
+	z-index: -1;
+}
+
+
+#neptune {
+	width: 50px;
+	height: 50px;
+	background: linear-gradient(to bottom, #0D47A1, #1565C0);
+	top: 60%;
+	left: 10%;
+}
+
+#neptune::before {
+	content: '';
+	position: absolute;
+	top: -10px; /* Сдвиг вверх для центрирования */
+	left: -10px; /* Сдвиг влево для центрирования */
+	width: 75px; /* Ширина кольца (больше планеты) */
+	height: 75px; /* Высота кольца */
+	border: 2px solid rgba(255, 255, 255, 0.5); /* Полупрозрачные кольца */
+	border-radius: 50%; /* Круг */
+	background: radial-gradient(circle, transparent 40%, rgba(179, 229, 252, 0.3) 50%, transparent 60%); /* Градиент для реализма */
+	z-index: -1; /* За планетой */
+}
+
+
+.planet:hover {
+	transform: scale(1.5);
+}
+
+.middle {
+	background: linear-gradient(to bottom, #87CEEB 0%, #FFFFE0 100%);
+}
+
+#about {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 50px 20px;
+	text-align: center;
+}
+
+#about p {
+	font-size: 20px;
+	line-height: 1.5;
+}
+
+#about ul {
+	list-style: none;
+	padding: 0;
+}
+
+#about li {
+	display: inline-block;
+	margin: 10px;
+	padding: 10px;
+	background-color: #E0FFFF;
+	border-radius: 15px;
+}
+
+#projects {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 50px 20px;
+	text-align: center;
+}
+
+.project {
+	border: 1px solid #ccc;
+	padding: 20px;
+	margin: 20px 0;
+	border-radius: 10px;
+	background-color: white;
+}
+
+.project a {
+	margin: 10px;
+	color: #4CAF50;
+	text-decoration: none;
+}
+
+.contacts {
+	background: linear-gradient(to bottom, #FFFFE0 0%,#FFFACD  100%);
+	color: black;
+	padding: 50px 20px;
+	text-align: center;
+}
+
+#contact {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 50px 20px;
+	text-align: center;
+	background-color: white;
+}
+
+#contact form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#contact input, #contact textarea {
+	width: 100%;
+	max-width: 400px;
+	margin: 10px 0;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+}
+
+#contact button {
+	background-color: #4CAF50;
+	color: white;
+	border: none;
+	padding: 10px 20px;
+	cursor: pointer;
+}

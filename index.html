@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Моё портфолио</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<header id="hero">
+		<h1>Tuvakova Kamilla</h1>
+		<p> Frontend Developer</p>
+		<button onclick="scrollToSection('about')">Узнать больше</button>
+		<div class="galaxy">
+			<div class="planet" id="earth"></div>
+			<div class="planet" id="mars"></div>
+			<div class="planet" id="venus"></div>
+			<div class="planet" id="uran"></div>
+			<div class="planet" id="neptune"></div>
+		</div>
+	</header>
+
+	<main class="middle">
+		<section id="about">
+			<h2>О себе</h2>
+			<p>Я начинающий фронтенд-разработчик. Люблю создавать красивые и функциональные сайты. Учусь HTML, CSS, JavaScript и React.</p>
+			<h3>Навыки</h3>
+			<ul>
+				<li>HTML5</li>
+				<li>CSS3</li>
+				<li>JavaScript (базовый)</li>
+				<li>React</li>
+				<li>Git</li>
+				<li>Figma</li>
+			</ul>
+		</section>
+
+		<section id="projects">
+			<h2>Мои проекты</h2>
+			<div class="project">
+				<h3>Погодное приложение</h3>
+				<p>Приложение, которое показывает погоду с помощью API.</p>
+				<a href="https://github.com/Tuvakova" target="_blank">GitHub</a>
+				<a href="https://github.com/Tuvakova" target="_blank">Live Demo</a>
+			</div>
+			<div class="project">
+				<h3>Интерактивный портфолио-сайт</h3>
+				<p>Этот сайт! С анимациями и адаптивностью.</p>
+				<a href="https://github.com/Tuvakova" target="_blank">GitHub</a>
+			</div>
+		</section>
+	</main>
+	<footer class="contacts">
+		<section id="contact">
+			<h2>Контакты</h2>
+			<p>Email: tuvakovakamilla54@gmail.com</p>
+			<p>GitHub: <a href="https://github.com/Tuvakova" target="_blank">moy-git</a></p>
+			<form>
+				<input type="text" placeholder="Ваше имя" required>
+				<input type="email" placeholder="Ваш email" required>
+				<textarea placeholder="Сообщение"></textarea>
+				<button type="submit">Отправить</button>
+			</form>
+		</section>
+	</footer>
+	<script src="script.js"></script>
+
+</body>
+
+</html>
