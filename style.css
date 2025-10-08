@@ -65,6 +65,43 @@ body {
 	pointer-events: none;
 }
 
+@media (max-width: 768px) {
+	.galaxy {
+		position: relative;
+		top: auto;
+		left: auto;
+		width: 100%;
+		height: auto;
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+		padding: 10px 0;
+		pointer-events: auto;
+	}
+
+	.planet {
+		position: relative;
+		top: auto;
+		left: auto;
+		width: 25px;
+		height: 25px;
+		margin: 0 5px;
+		transform: none;
+	}
+
+
+	.planet::before {
+		width: 37px;
+		height: 37px;
+		top: -6px;
+		left: -6px;
+	}
+
+}
+
+
+
+
 .planet {
 	position: absolute;
 	border-radius: 50%;
